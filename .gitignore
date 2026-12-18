@@ -1,0 +1,9 @@
+salida_local/
+cache/
+__pycache__/
+*.pyc
+*.xlsx
+clientes_snapshot.csv
+clientes_rfm.csv
+candidatos_prescripcion.csv
+.env

@@ -1,0 +1,19 @@
+{
+  "PLN_texts": 3000,
+  "human_labels_status": "pending",
+  "anomaly_rows": 990,
+  "synthetic_events": 80,
+  "injected_weeks": 120,
+  "pilot_units": 4000,
+  "pilot_control_rate_simulated": 0.5985,
+  "pilot_treated_rate_simulated": 0.6285,
+  "snapshot_rows": 54826,
+  "public_customer_keys": false,
+  "source_reconstruction_status": "completed locally with original E1 XLSX; 5 CSVs equivalent to E1 silver derivation",
+  "remote_colab_status": "not tested end-to-end",
+  "version": "v0.2",
+  "pilot_profiles": 4,
+  "pilot_units_per_profile_arm": 500,
+  "E2_inputs_unchanged": true,
+  "templates_are_empty": true
+}

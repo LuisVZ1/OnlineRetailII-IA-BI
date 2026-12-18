@@ -1,0 +1,5 @@
+constraint_id,parameter_source,rule,unit,type,required,provenance
+budget,monthly_budget_gbp,sum(cost_i*x_i) <= B,GBP/mes,operativa,True,assumed
+capacity,contact_capacity_fraction,sum(x_i) <= floor(K*N),fraccion,operativa,True,assumed
+binary,,"x_i in {0,1}; a lo sumo una intervención por candidato y ciclo",binaria,operativa,True,assumed
+diversification,max_segment_contact_share,sum(x_i para cluster s) <= q*sum(x_i); comparar con y sin restricción; evaluar factibilidad,fraccion,estrategica,False,assumed

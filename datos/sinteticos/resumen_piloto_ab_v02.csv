@@ -1,0 +1,6 @@
+profile_id,n_control,n_treatment,retention_control,retention_treatment,difference_absolute,ci95_low,ci95_high,provenance
+TOTAL_BALANCEADO,2000,2000,0.5985,0.6285,0.029999999999999916,-0.0001669883879714673,0.0601669883879713,synthetic_simulation_not_real_effect
+P1_baja_frecuencia_bajo_monto,500,500,0.376,0.408,0.03199999999999997,-0.028484977572947837,0.09248497757294778,synthetic_simulation_not_real_effect
+P2_baja_frecuencia_alto_monto,500,500,0.51,0.542,0.03200000000000003,-0.029865002345429485,0.09386500234542955,synthetic_simulation_not_real_effect
+P3_alta_frecuencia_bajo_monto,500,500,0.674,0.682,0.008000000000000007,-0.04991791708961916,0.06591791708961917,synthetic_simulation_not_real_effect
+P4_alta_frecuencia_alto_monto,500,500,0.834,0.882,0.04800000000000004,0.004833697587122467,0.09116630241287763,synthetic_simulation_not_real_effect

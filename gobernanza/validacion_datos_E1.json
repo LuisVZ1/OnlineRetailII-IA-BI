@@ -1,0 +1,19 @@
+{
+  "plata_rows": 1044848,
+  "retrospective_reversals": 9,
+  "snapshot_rows": 54826,
+  "rfm_rows": 3444,
+  "candidates_scoring": 1660,
+  "weeks": 99,
+  "last_source_date": "2011-12-09 12:50:00",
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "target": "inactividad, no abandono definitivo",
+  "source_mode": "E1 ZIP",
+  "checks": [
+    "unique customer-cutoff",
+    "complete horizons",
+    "purged chronological splits",
+    "KPI identity",
+    "unlabeled scoring"
+  ]
+}

@@ -1,0 +1,5 @@
+profile_id,uplift_low,uplift_base,uplift_high,cost_low_gbp,cost_base_gbp,cost_high_gbp,justification,provenance,status
+P1_baja_frecuencia_bajo_monto,-0.02,0.01,0.04,1,2,5,"Hipótesis ilustrativa, no efecto estimado; variar respuesta y costo por perfil.",assumed,draft_pending_team_review
+P2_baja_frecuencia_alto_monto,-0.01,0.06,0.1,1,3,6,"Hipótesis ilustrativa, no efecto estimado; variar respuesta y costo por perfil.",assumed,draft_pending_team_review
+P3_alta_frecuencia_bajo_monto,-0.01,0.04,0.08,1,3,6,"Hipótesis ilustrativa, no efecto estimado; variar respuesta y costo por perfil.",assumed,draft_pending_team_review
+P4_alta_frecuencia_alto_monto,-0.02,0.03,0.06,2,4,6,"Hipótesis ilustrativa, no efecto estimado; variar respuesta y costo por perfil.",assumed,draft_pending_team_review

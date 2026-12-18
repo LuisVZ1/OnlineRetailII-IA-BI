@@ -1,0 +1,5 @@
+dimension,indicator,frequency,reference,proposed_trigger,proposed_role
+performance,"PR-AUC, ROC-AUC, precision@capacity, Brier",monthly after 90d,validation reference,to define before deployment,data science
+drift,PSI for score and key features,monthly,training distribution,illustrative review 0.10 / investigate 0.25,data science
+equity,"TPR gap, n positives and uncertainty UK vs Other",monthly after 90d,test reference,provisional gap 0.10; review sample size,governance
+use,accepted/rejected/executed recommendations,monthly,no actual deployment,to agree with business owner,business owner

@@ -1,0 +1,5 @@
+profile_id,high_frequency,high_monetary,frequency_threshold,monetary_threshold_gbp,train_candidate_periods,historical_retention_rate,frequency_median,monetary_90d_median_gbp,recency_median_days,provenance
+P1_baja_frecuencia_bajo_monto,False,False,3,598.48,2439,0.38786387863878635,1.0,283.97,14.0,derived_real_aggregate_train_only
+P2_baja_frecuencia_alto_monto,False,True,3,598.48,748,0.5133689839572193,2.0,871.81,13.0,derived_real_aggregate_train_only
+P3_alta_frecuencia_bajo_monto,True,False,3,598.48,1112,0.6753597122302158,3.0,379.56500000000005,14.0,derived_real_aggregate_train_only
+P4_alta_frecuencia_alto_monto,True,True,3,598.48,2803,0.8415982875490546,5.0,1259.4,10.0,derived_real_aggregate_train_only

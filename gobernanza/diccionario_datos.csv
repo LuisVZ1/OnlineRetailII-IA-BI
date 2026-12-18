@@ -1,0 +1,182 @@
+file,variable,csv_inferred_type,definition,missing,access,model_use
+pln_corpus.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_corpus.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
+pln_corpus.csv,topic_generation,object,"Intended topic from generator, not human truth",0,public_candidate,review by model stage
+pln_corpus.csv,sentiment_generation,object,"Intended polarity from generator, not human truth",0,public_candidate,review by model stage
+pln_corpus.csv,language,object,Language code,0,public_candidate,review by model stage
+pln_corpus.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,public_candidate,never predictor
+pln_corpus.csv,synthetic_flag,bool,True for synthetic records,0,public_candidate,review by model stage
+pln_corpus.csv,template_family,object,Generation family identifier,0,public_candidate,review by model stage
+pln_corpus.csv,generation_version,object,Generator version,0,public_candidate,review by model stage
+pln_corpus.csv,seed,int64,Random seed,0,public_candidate,review by model stage
+pln_validacion_consenso.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_validacion_consenso.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
+pln_validacion_consenso.csv,topic,float64,Independent human topic annotation; initially blank,200,public_candidate,review by model stage
+pln_validacion_consenso.csv,sentiment,float64,Independent human sentiment annotation; initially blank,200,public_candidate,review by model stage
+pln_validacion_consenso.csv,notes,float64,Human annotation rationale; initially blank,200,public_candidate,review by model stage
+pln_entrenamiento.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_entrenamiento.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
+pln_entrenamiento.csv,topic_generation,object,"Intended topic from generator, not human truth",0,public_candidate,review by model stage
+pln_entrenamiento.csv,sentiment_generation,object,"Intended polarity from generator, not human truth",0,public_candidate,review by model stage
+pln_entrenamiento.csv,language,object,Language code,0,public_candidate,review by model stage
+pln_entrenamiento.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,public_candidate,never predictor
+pln_entrenamiento.csv,synthetic_flag,bool,True for synthetic records,0,public_candidate,review by model stage
+pln_entrenamiento.csv,template_family,object,Generation family identifier,0,public_candidate,review by model stage
+pln_entrenamiento.csv,generation_version,object,Generator version,0,public_candidate,review by model stage
+pln_entrenamiento.csv,seed,int64,Random seed,0,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,topic,float64,Independent human topic annotation; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,sentiment,float64,Independent human sentiment annotation; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,notes,float64,Human annotation rationale; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,topic,float64,Independent human topic annotation; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,sentiment,float64,Independent human sentiment annotation; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,notes,float64,Human annotation rationale; initially blank,200,public_candidate,review by model stage
+anomalias_controladas.csv,week_start,object,Monday starting complete calendar week,0,public_candidate,review by model stage
+anomalias_controladas.csv,gross_identified_gbp,float64,Observed gross identified positive merchandise purchase GBP without retrospective adjustment,0,public_candidate,review by model stage
+anomalias_controladas.csv,scenario_id,object,Simulation replicate ID,0,public_candidate,review by model stage
+anomalias_controladas.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,public_candidate,never predictor
+anomalias_controladas.csv,simulated_gbp,float64,Observed baseline with controlled synthetic injection,0,public_candidate,review by model stage
+anomalias_controladas.csv,injected,int64,"1=known artificial alteration; 0=no injection, not proof of normality",0,public_candidate,review by model stage
+anomalias_controladas.csv,event_id,object,Synthetic anomaly identifier,870,public_candidate,review by model stage
+anomalias_controladas.csv,factor,float64,Multiplicative perturbation; 1 if no injection,0,public_candidate,review by model stage
+anomalias_controladas.csv,provenance,object,Origin category; derived or mixed; see ledger,0,public_candidate,never predictor
+pln_aplicacion.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_aplicacion.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
+pln_aplicacion.csv,synthetic_flag,bool,True for synthetic records,0,public_candidate,review by model stage
+registro_anomalias.csv,scenario_id,object,Simulation replicate ID,0,public_candidate,review by model stage
+registro_anomalias.csv,event_id,object,Synthetic anomaly identifier,0,public_candidate,review by model stage
+registro_anomalias.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,public_candidate,never predictor
+registro_anomalias.csv,type,object,Synthetic anomaly type,0,public_candidate,review by model stage
+registro_anomalias.csv,start_week,object,Start of injected event,0,public_candidate,review by model stage
+registro_anomalias.csv,duration_weeks,int64,Duration of injected event,0,public_candidate,review by model stage
+registro_anomalias.csv,factor,float64,Multiplicative perturbation; 1 if no injection,0,public_candidate,review by model stage
+registro_anomalias.csv,provenance,object,Origin category; derived or mixed; see ledger,0,public_candidate,never predictor
+kpi_semanal.csv,week_start,object,Monday starting complete calendar week,0,public_candidate,review by model stage
+kpi_semanal.csv,gross_identified_gbp,float64,Observed gross identified positive merchandise purchase GBP without retrospective adjustment,0,public_candidate,review by model stage
+kpi_semanal.csv,active_customers,int64,Distinct identified customers in week,0,public_candidate,review by model stage
+kpi_semanal.csv,customer_invoices,int64,Distinct customer/invoice pairs in week,0,public_candidate,review by model stage
+kpi_semanal.csv,retrospective_E1_gbp,float64,E1 retrospective eligible gross GBP for comparison only,0,public_candidate,review by model stage
+kpi_semanal.csv,frequency,float64,customer_invoices / active_customers; undefined at zero,1,public_candidate,review by model stage
+kpi_semanal.csv,ticket_gbp,float64,gross_identified_gbp / customer_invoices; undefined at zero,1,public_candidate,review by model stage
+kpi_semanal.csv,provenance,object,Origin category; derived or mixed; see ledger,0,public_candidate,never predictor
+resumen_cohortes.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,public_candidate,never predictor
+resumen_cohortes.csv,cutoff,object,End of observation date inclusive,0,public_candidate,never predictor
+resumen_cohortes.csv,candidatos,int64,Count of monthly candidates,0,public_candidate,review by model stage
+resumen_cohortes.csv,etiquetas,int64,Count of matured target labels,0,public_candidate,review by model stage
+resumen_cohortes.csv,inactivos,float64,Count of inactives; blank for censored cohort,3,public_candidate,review by model stage
+resumen_cohortes.csv,tasa_inactividad,float64,Mean of observed matured target,3,public_candidate,review by model stage
+clientes_rfm.csv,customer_key,object,E1 pseudonym; indirect identifier; never a predictor,0,teacher_private/runtime,never predictor
+clientes_rfm.csv,cutoff,object,End of observation date inclusive,0,teacher_private/runtime,never predictor
+clientes_rfm.csv,recency_days,int64,Days since latest eligible purchase at cutoff,0,teacher_private/runtime,review by model stage
+clientes_rfm.csv,frequency_180d,int64,Distinct invoices per customer in trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_rfm.csv,monetary_180d,float64,Gross eligible purchase GBP in trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_rfm.csv,ticket_180d,float64,monetary_180d/frequency_180d in GBP,0,teacher_private/runtime,review by model stage
+clientes_rfm.csv,country_last,object,Country of latest purchase at cutoff,0,teacher_private/runtime,never predictor
+clientes_rfm.csv,geo_group,object,UK vs Other based on latest country,0,teacher_private/runtime,never predictor
+clientes_rfm.csv,candidate_month,bool,At least one eligible purchase in cutoff month,0,teacher_private/runtime,never predictor
+clientes_rfm.csv,provenance,object,Origin category; derived or mixed; see ledger,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,customer_key,object,E1 pseudonym; indirect identifier; never a predictor,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,monetary_180d,float64,Gross eligible purchase GBP in trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,frequency_180d,int64,Distinct invoices per customer in trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,units_180d,int64,Units in eligible purchases trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,products_180d,int64,Distinct product codes trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,purchase_days_180d,int64,Distinct purchase dates trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,recency_days,int64,Days since latest eligible purchase at cutoff,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,ticket_180d,float64,monetary_180d/frequency_180d in GBP,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,observed_tenure_days,int64,Days from first observed eligible purchase; left censored,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,monetary_30d,float64,Gross GBP last 30 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,frequency_30d,int64,Distinct invoices last 30 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,monetary_90d,float64,Gross GBP last 90 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,frequency_90d,int64,Distinct invoices last 90 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,monetary_prev90d,float64,GBP in earlier half of 180d window,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,frequency_prev90d,int64,Distinct invoices in earlier half of 180d window,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,country_last,object,Country of latest purchase at cutoff,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,geo_group,object,UK vs Other based on latest country,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,candidate_month,bool,At least one eligible purchase in cutoff month,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,gross_current_month,float64,Gross eligible purchases GBP in cutoff month,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,return_cancel_lines_180d,int64,Return/cancellation lines trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,return_cancel_abs_gbp_180d,float64,Absolute net signed return/cancellation amount GBP trailing 180 days,0,teacher_private/runtime,review by model stage
+candidatos_prescripcion.csv,cutoff,object,End of observation date inclusive,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,label_end,object,Cutoff plus 90 days inclusive,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,teacher_private/runtime,never predictor
+candidatos_prescripcion.csv,provenance,object,Origin category; derived or mixed; see ledger,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,customer_key,object,E1 pseudonym; indirect identifier; never a predictor,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,monetary_180d,float64,Gross eligible purchase GBP in trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,frequency_180d,int64,Distinct invoices per customer in trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,units_180d,int64,Units in eligible purchases trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,products_180d,int64,Distinct product codes trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,purchase_days_180d,int64,Distinct purchase dates trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,recency_days,int64,Days since latest eligible purchase at cutoff,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,ticket_180d,float64,monetary_180d/frequency_180d in GBP,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,observed_tenure_days,int64,Days from first observed eligible purchase; left censored,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,monetary_30d,float64,Gross GBP last 30 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,frequency_30d,int64,Distinct invoices last 30 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,monetary_90d,float64,Gross GBP last 90 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,frequency_90d,int64,Distinct invoices last 90 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,monetary_prev90d,float64,GBP in earlier half of 180d window,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,frequency_prev90d,int64,Distinct invoices in earlier half of 180d window,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,country_last,object,Country of latest purchase at cutoff,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,geo_group,object,UK vs Other based on latest country,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,candidate_month,bool,At least one eligible purchase in cutoff month,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,gross_current_month,float64,Gross eligible purchases GBP in cutoff month,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,return_cancel_lines_180d,int64,Return/cancellation lines trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,return_cancel_abs_gbp_180d,float64,Absolute net signed return/cancellation amount GBP trailing 180 days,0,teacher_private/runtime,review by model stage
+clientes_snapshot.csv,cutoff,object,End of observation date inclusive,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,label_end,object,Cutoff plus 90 days inclusive,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,inactivo_90d,float64,1=no eligible purchase in following 90 days; 0=at least one; blank if incomplete,9551,teacher_private/runtime,never predictor
+clientes_snapshot.csv,split,object,Temporal or text partition; monitor_only not for model fitting; score_unlabeled no target,0,teacher_private/runtime,never predictor
+clientes_snapshot.csv,provenance,object,Origin category; derived or mixed; see ledger,0,teacher_private/runtime,never predictor
+perfiles_referencia_train.csv,profile_id,object,Perfil de referencia por frecuencia y monto; no cluster E2A,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,high_frequency,bool,Frecuencia >= mediana train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,high_monetary,bool,Monto 90d >= mediana train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,frequency_threshold,int64,Mediana frecuencia 180d en candidatos train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,monetary_threshold_gbp,float64,"Mediana monto 90d en candidatos train, GBP",0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,train_candidate_periods,int64,Observaciones cliente-periodo de entrenamiento,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,historical_retention_rate,float64,1 - tasa histórica de inactividad 90d en train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,frequency_median,float64,Mediana frecuencia 180d perfil train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,monetary_90d_median_gbp,float64,Mediana monto 90d perfil train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,recency_median_days,float64,Mediana recencia perfil train,0,public_candidate,not predictor in T-learner; review by stage
+perfiles_referencia_train.csv,provenance,object,Ver metodología y encabezado: provenance,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,experiment_id,object,Ver metodología y encabezado: experiment_id,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,synthetic_customer_id,object,ID ficticio sin cliente real,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,profile_id,object,Perfil de referencia por frecuencia y monto; no cluster E2A,0,public_candidate,T-learner pre-treatment only
+piloto_ab_simulado_v02.csv,frequency_180d,int64,Frecuencia 180d sintética,0,public_candidate,T-learner pre-treatment only
+piloto_ab_simulado_v02.csv,monetary_90d,float64,Monto 90d sintético GBP,0,public_candidate,T-learner pre-treatment only
+piloto_ab_simulado_v02.csv,recency_days,int64,Recencia sintética,0,public_candidate,T-learner pre-treatment only
+piloto_ab_simulado_v02.csv,treatment,int64,"1 tratamiento, 0 control, aleatorio por perfil",0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,baseline_retention_prob,float64,Probabilidad basal simulada; no predictor,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,assumed_uplift,float64,Efecto impuesto; no predictor,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,simulated_retention_prob,float64,Probabilidad generadora; no predictor,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,retained_90d_simulated,int64,Resultado Bernoulli simulado; objetivo,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,intervention_cost_gbp,int64,Costo hipotético por brazo; no predictor,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,synthetic_flag,bool,Ver metodología y encabezado: synthetic_flag,0,public_candidate,not predictor in T-learner; review by stage
+piloto_ab_simulado_v02.csv,seed,int64,Ver metodología y encabezado: seed,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,profile_id,object,Perfil de referencia por frecuencia y monto; no cluster E2A,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,n_control,int64,Ver metodología y encabezado: n_control,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,n_treatment,int64,Ver metodología y encabezado: n_treatment,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,retention_control,float64,Ver metodología y encabezado: retention_control,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,retention_treatment,float64,Ver metodología y encabezado: retention_treatment,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,difference_absolute,float64,Diferencia de proporciones tratamiento menos control artificial,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,ci95_low,float64,Límite inferior IC normal aproximado 95%,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,ci95_high,float64,Límite superior IC normal aproximado 95%,0,public_candidate,not predictor in T-learner; review by stage
+resumen_piloto_ab_v02.csv,provenance,object,Ver metodología y encabezado: provenance,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,profile_id,object,Perfil de referencia por frecuencia y monto; no cluster E2A,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,uplift_low,float64,Mínimo supuesto de incremento absoluto,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,uplift_base,float64,Moda supuesta de incremento absoluto,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,uplift_high,float64,Máximo supuesto de incremento absoluto,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,cost_low_gbp,int64,Costo mínimo hipotético por contacto,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,cost_base_gbp,int64,Costo modal hipotético por contacto,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,cost_high_gbp,int64,Costo máximo hipotético por contacto,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,justification,object,Ver metodología y encabezado: justification,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,provenance,object,Ver metodología y encabezado: provenance,0,public_candidate,not predictor in T-learner; review by stage
+parametros_retencion_segmentos.csv,status,object,Ver metodología y encabezado: status,0,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,constraint_id,object,Ver metodología y encabezado: constraint_id,0,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,parameter_source,object,Ver metodología y encabezado: parameter_source,1,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,rule,object,Ver metodología y encabezado: rule,0,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,unit,object,Ver metodología y encabezado: unit,0,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,type,object,Ver metodología y encabezado: type,0,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,required,bool,Ver metodología y encabezado: required,0,public_candidate,not predictor in T-learner; review by stage
+restricciones_retencion.csv,provenance,object,Ver metodología y encabezado: provenance,0,public_candidate,not predictor in T-learner; review by stage

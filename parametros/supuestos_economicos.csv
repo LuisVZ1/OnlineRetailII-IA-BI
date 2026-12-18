@@ -1,0 +1,11 @@
+phase,parameter,low,base,high,unit,justification,provenance,status
+E2A,false_alarm_cost_gbp,10.0,25.0,50.0,GBP/evento,Revisión hipotética; no es un costo observado.,assumed,draft_pending_team_review
+E2A,missed_anomaly_cost_gbp,100.0,250.0,500.0,GBP/evento,Costo de omisión hipotético; explorar razón de costos.,assumed,draft_pending_team_review
+E2B/E3,intervention_cost_gbp,1.0,3.0,6.0,GBP/contacto,Costo estándar hipotético E2B; E3 usa costos por perfil dentro de este rango.,assumed,draft_pending_team_review
+E2B,false_negative_cost_gbp,20.0,60.0,120.0,GBP/cliente,"Pérdida de oportunidad hipotética para matriz de errores, no ahorro demostrado.",assumed,draft_pending_team_review
+E3,contribution_margin,0.15,0.3,0.45,proporción,Margen hipotético sobre importe comercial recuperado.,assumed,draft_pending_team_review
+E3,uplift_absolute,-0.02,0.03,0.1,probabilidad absoluta,"Rango envolvente de perfiles; 3% es escenario general de referencia E1, no promedio estimado. Para E3 usar tabla por perfil.",assumed,draft_pending_team_review
+E3,monthly_budget_gbp,500.0,1000.0,2000.0,GBP/mes,Restricción financiera hipotética.,assumed,draft_pending_team_review
+E3,contact_capacity_fraction,0.1,0.2,0.3,proporción de candidatos,Restricción operativa; redondear hacia abajo.,assumed,draft_pending_team_review
+E3,max_segment_contact_share,0.4,0.6,0.8,proporción de contactos,Límite estratégico propuesto; evaluar factibilidad y equidad.,assumed,draft_pending_team_review
+E3,value_multiplier_90d,0.6,1.0,1.4,factor,Escala hipotética del importe histórico 90d como aproximación condicional futura.,assumed,draft_pending_team_review

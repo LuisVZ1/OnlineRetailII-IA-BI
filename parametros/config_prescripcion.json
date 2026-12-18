@@ -1,0 +1,76 @@
+{
+  "version": "v0.2",
+  "status": "draft_pending_team_review",
+  "currency": "GBP",
+  "decision_frequency": "monthly",
+  "prediction_horizon_days": 90,
+  "value_horizon_days": 90,
+  "objective": "maximize sum(x_i*(uplift_i*conditional_gross_90d_i*margin_i-cost_i)); hypothetical incremental net contribution in GBP/90d",
+  "constraints": [
+    {
+      "name": "budget",
+      "definition": "sum(cost_i*x_i) <= monthly_budget_gbp"
+    },
+    {
+      "name": "capacity",
+      "definition": "sum(x_i) <= floor(contact_capacity_fraction*N)"
+    },
+    {
+      "name": "binary",
+      "definition": "x_i in {0,1}; at most one contact per candidate per decision"
+    },
+    {
+      "name": "strategic_diversification_optional",
+      "definition": "sum(x_i for segment s) <= max_segment_contact_share*sum(x_i); verify feasibility; compare with and without"
+    }
+  ],
+  "comparison_policies": [
+    "no contact",
+    "risk ranking with same limits",
+    "optimization"
+  ],
+  "marginal_value": "For integer model, re-solve with incremental budget/capacity; LP shadow prices only for relaxation.",
+  "monte_carlo": {
+    "iterations_proposed": 10000,
+    "seed": 20261217,
+    "distributions": {
+      "uplift_absolute": {
+        "type": "triangular",
+        "source": "profile",
+        "columns": [
+          "uplift_low",
+          "uplift_base",
+          "uplift_high"
+        ]
+      },
+      "intervention_cost_gbp": {
+        "type": "triangular",
+        "source": "profile",
+        "columns": [
+          "cost_low_gbp",
+          "cost_base_gbp",
+          "cost_high_gbp"
+        ]
+      },
+      "contribution_margin": {
+        "type": "triangular",
+        "source": "general",
+        "parameter": "contribution_margin"
+      },
+      "value_multiplier_90d": {
+        "type": "triangular",
+        "source": "general",
+        "parameter": "value_multiplier_90d"
+      }
+    },
+    "note": "Use shared scenario draws per profile across policies for fair comparison; clip uplift to [-p_retention,p_inactivity]. Keep chosen allocation fixed for uncertainty; reoptimize separately for sensitivity. Distributions are illustrative, not fitted. Report P5, P50, P95 and P(net<0)."
+  },
+  "value": "Use historical gross 90d as a hypothetical proxy for conditional future gross, times assumed margin and value multiplier. Do not multiply absolute uplift by risk again. Do not equate E1 annualized exposure £57,138.37 to actual incremental benefit. Avoid overlapping monthly windows in annual ROI.",
+  "monitoring": "Proposed plan, not deployed. Use historical windows for discrimination, calibration, PSI, equity and label maturity; operational use log remains blank until deployment.",
+  "profile_assignment": "Assign each E3 candidate to fixed reference profile using frequency_180d >= 3 and monetary_90d >= 598.48 GBP (train medians). Profiles are not K-means outputs. Summarize membership and outcomes by actual E2A clusters separately; do not equate labels.",
+  "parameter_sources": {
+    "general": "parametros/supuestos_economicos.csv",
+    "profile": "parametros/parametros_retencion_segmentos.csv",
+    "constraints": "parametros/restricciones_retencion.csv"
+  }
+}
