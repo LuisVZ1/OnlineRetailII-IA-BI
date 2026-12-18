@@ -1,5 +1,5 @@
 {
-  "version": "v0.2",
+  "version": "v0.3",
   "files": [
     {
       "path": ".gitignore",
@@ -8,8 +8,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3893,
-      "sha256": "d0efa34b7d630054155f736dabc4aa91065b2174c713f3a5ac5bd70903b9607a"
+      "bytes": 4302,
+      "sha256": "88c42ee46c49f150f739ffb104ae41c560f285d949c18ea39e9ccb32dc0d5468"
     },
     {
       "path": "datos/agregados/kpi_semanal.csv",
@@ -38,33 +38,33 @@
     },
     {
       "path": "datos/sinteticos/pln_aplicacion.csv",
-      "bytes": 179759,
-      "sha256": "71b946068d1d4f8c49c37fc0678d144c4012603dbb36802aef23db89719a1cd2"
+      "bytes": 118719,
+      "sha256": "8d51d1295f1a8f8e21e3d1a1f8a910685b9f0568b51d70706e953514c2875bb2"
     },
     {
       "path": "datos/sinteticos/pln_corpus.csv",
-      "bytes": 571637,
-      "sha256": "345465d27c7b2c23164f1f88dd0d1ef6ee94567f08825833911470ec6c4a46db"
+      "bytes": 383286,
+      "sha256": "7182bcacafd6dc127764791207d5bcec02abdd36d558deff5c830b18f7a2aef9"
     },
     {
       "path": "datos/sinteticos/pln_entrenamiento.csv",
-      "bytes": 214072,
-      "sha256": "35f9c9623da01351de3cc7b48993b9aa3dafe48cc436addeaf56bc7d55f649f4"
+      "bytes": 143367,
+      "sha256": "2e73602a2e6ea7725282f6b8c38ecb54fbfc2b1a0aab1fab7750114ad445aff2"
     },
     {
       "path": "datos/sinteticos/pln_validacion_anotador_1.csv",
-      "bytes": 26055,
-      "sha256": "f676e40f959b5300343f18bf0fefe2b33be5eabb0cc9c9ce0397899bea19e43f"
+      "bytes": 16356,
+      "sha256": "04753979c5722b7bf985c83ac00f3ac9a828f3839e37bf181c1fb375fcc3faef"
     },
     {
       "path": "datos/sinteticos/pln_validacion_anotador_2.csv",
-      "bytes": 26055,
-      "sha256": "f676e40f959b5300343f18bf0fefe2b33be5eabb0cc9c9ce0397899bea19e43f"
+      "bytes": 16356,
+      "sha256": "04753979c5722b7bf985c83ac00f3ac9a828f3839e37bf181c1fb375fcc3faef"
     },
     {
       "path": "datos/sinteticos/pln_validacion_consenso.csv",
-      "bytes": 26055,
-      "sha256": "f676e40f959b5300343f18bf0fefe2b33be5eabb0cc9c9ce0397899bea19e43f"
+      "bytes": 16356,
+      "sha256": "04753979c5722b7bf985c83ac00f3ac9a828f3839e37bf181c1fb375fcc3faef"
     },
     {
       "path": "datos/sinteticos/registro_anomalias.csv",
@@ -78,8 +78,13 @@
     },
     {
       "path": "gobernanza/bitacora_IA_inicial.md",
-      "bytes": 1165,
-      "sha256": "2d1e2b902b2b6e590fb7a72ebb67a7c86d0a91c186e265164df554f0cfd8d865"
+      "bytes": 1456,
+      "sha256": "eb9fc1ac24f34d589452c52e4a1743e907c3f8c2d5012e1d86a700e8f254a689"
+    },
+    {
+      "path": "gobernanza/control_pln.md",
+      "bytes": 1733,
+      "sha256": "004c1746f34554740987c40573f85f0853288a9e2780ecf41ab6b1b22485516a"
     },
     {
       "path": "gobernanza/diccionario_datos.csv",
@@ -89,7 +94,7 @@
     {
       "path": "gobernanza/matriz_procedencia.csv",
       "bytes": 2532,
-      "sha256": "a70558e017066fbc6633edc999fb6e097f4f443b4aa26e429f95206e230b61bd"
+      "sha256": "97f7c5c58640a86068d4de357bc33acdc70563901c7c7889ad5aac14d1220a52"
     },
     {
       "path": "gobernanza/metodologia_E3_v02.md",
@@ -98,8 +103,8 @@
     },
     {
       "path": "gobernanza/protocolo_anotacion.md",
-      "bytes": 1204,
-      "sha256": "a09ad6a7586e080b5511d119b2488f312896719ce51094d1b4885c1fd7bdbd22"
+      "bytes": 1549,
+      "sha256": "fefc10a37b81d1d04c387bdb01b93ebbf519e46d4809ba4e548f431290e9a7a6"
     },
     {
       "path": "gobernanza/validacion_datos_E1.json",
@@ -113,13 +118,13 @@
     },
     {
       "path": "gobernanza/verificacion_complementos.json",
-      "bytes": 614,
-      "sha256": "105068a7b9024da910bba47b2185bb8af71d600c8bfd9f317a31a7f57338d684"
+      "bytes": 667,
+      "sha256": "33904ff4961d8e79570573123fab3ab8864f3bbd7eb0a6eb75f8580dccc998c6"
     },
     {
       "path": "notebooks/00_Preparar_Datos_Colab.ipynb",
-      "bytes": 3565,
-      "sha256": "e1403da15ede576b4515d0e29d9dd796cec0e480360bb690cd11329ce0c2a719"
+      "bytes": 3569,
+      "sha256": "f4b4f89ad3977d5a0717d56e0b84db8abf3071c5be50c157b769b30c163fbd99"
     },
     {
       "path": "parametros/config_prescripcion.json",
@@ -178,13 +183,18 @@
     },
     {
       "path": "scripts/generar_complementos.py",
-      "bytes": 14467,
-      "sha256": "671bca6cc67da2bbec8576f1e994d6ece875fe02dd064f561f99f5601e7ba93d"
+      "bytes": 5703,
+      "sha256": "2799545ccf20c89e47d1d5eacf27f9fa2b2ef4baf3c3a78ff2ca092aa7ad60e1"
     },
     {
       "path": "scripts/generar_piloto_v02.py",
       "bytes": 2832,
       "sha256": "b4253d223a16327e8c67cf2fb4f99639839e2b98219f07751789ac72aefc57e8"
+    },
+    {
+      "path": "scripts/patrones_pln.txt",
+      "bytes": 11053,
+      "sha256": "174a947aa10a10108c408bb6ad45b359269be4a9df8302364072b024c65b65ef"
     },
     {
       "path": "scripts/preparar_datos.py",

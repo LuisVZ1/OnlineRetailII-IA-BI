@@ -1,11 +1,14 @@
-# OnlineRetailII-IA-BI | Complementos E2/E3 (v0.2)
+# OnlineRetailII-IA-BI | Complementos E2/E3 (v0.3)
 
 Prototipo académico para priorización mensual de clientes y asignación de recursos de fidelización. Fuente real: Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D (CC BY 4.0). Se conserva E1 sin modificar. Las tablas agregadas son adaptaciones; no se republica la capa plata detallada ni informes personales. No se incluye material del docente.
+
+## Versión vigente para E2A
+Usar únicamente la muestra V0.3. Los nombres con sufijo v02 del piloto y de la metodología E3 identifican componentes que siguen vigentes sin cambios. Consultar [control del corpus](gobernanza/control_pln.md). Durante la anotación abrir únicamente la plantilla individual y el protocolo.
 
 ## Ejecución
 Instalar requirements.txt y ejecutar `python scripts/preparar_datos.py --out salida_local`. Descarga UCI y comprueba SHA-256 del XLSX; reproduce la proyección analítica necesaria de E1, no todas las 24 columnas de E1. Alternativamente `--e1-zip RUTA` utiliza el ZIP original de entrega (plata); esta ruta fue ejecutada con éxito. La reconstrucción local desde Excel original E1 se completó; las cinco tablas coinciden con las de plata E1 (rtol 1e-10 / atol 1e-8). Descarga UCI y ejecución Colab limpio pendientes. El notebook de preparación incluye descarga automática desde GitHub una vez publicado, con opción de fijar SHA de commit. No incluye entrenamiento de modelos, SHAP, optimización ni tablero definitivo.
 
-`python scripts/generar_complementos.py` con la opción --regenerar-pln regenera corpus y anomalías (protege anotaciones existentes). Ejecutar python scripts/generar_piloto_v02.py para piloto estratificado y resumen. Los CSV ya generados están en datos/sinteticos. No requiere API de IA. No ejecutar sobre anotaciones humanas completadas sin respaldarlas.
+`python scripts/generar_complementos.py` con la opción --regenerar-pln regenera solo el corpus. --regenerar-anomalias reproduce los escenarios de forma independiente (protege anotaciones existentes). Ejecutar python scripts/generar_piloto_v02.py para piloto estratificado y resumen. Los CSV ya generados están en datos/sinteticos. No requiere API de IA. No ejecutar sobre anotaciones humanas completadas sin respaldarlas.
 
 ## Reglas metodológicas
 - La plata E1 contiene exclusión retrospectiva de 9 compras extremas; se recalcula la regla limitada a las 100 mayores compras exclusivamente con el prefijo al corte para evitar usar reversiones futuras. La etiqueta se calcula al cierre del horizonte de 90 días, sin usar datos posteriores. Es inactividad observada, no abandono contractual. La regla de deduplicación de E1 se conserva. La asignación de seudónimo usa el mapa histórico de E1 y no es predictor ni anonimización.
@@ -16,6 +19,6 @@ Instalar requirements.txt y ejecutar `python scripts/preparar_datos.py --out sal
 - El repositorio público contiene exclusivamente código, agregados, textos y escenarios artificiales, parámetros y documentación. Los datos individuales derivados solo se entregan al docente por canal restringido y se regeneran en el entorno de ejecución.
 
 ## Estado
-V02 contrastada con P_S3: cuatro perfiles de referencia (NO clusters K-means), piloto sintético heterogéneo, hipótesis y restricciones, plantillas vacías. Pendientes: anotación humana, prueba remota en Colab, validación de supuestos, modelos E2A/E2B, optimización y tablero E3. No se afirma que se hayan completado los entregables.
+Base E3 V02 conservada y contrastada con P_S3: cuatro perfiles de referencia (NO clusters K-means), piloto sintético heterogéneo, hipótesis y restricciones, plantillas vacías. Pendientes: anotación humana, prueba remota en Colab, validación de supuestos, modelos E2A/E2B, optimización y tablero E3. No se afirma que se hayan completado los entregables.
 
 Ver gobernanza/metodologia_E3_v02.md para decisiones y límites.

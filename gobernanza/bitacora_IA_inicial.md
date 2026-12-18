@@ -7,3 +7,6 @@ Pendiente: revisión humana de los datos y supuestos, anotación por dos persona
 
 ## 18/12/2026 – V02
 ChatGPT contrastó guías, transcripción y ejemplos S2/S3; preparó hipótesis por perfil, piloto estratificado, supuestos y plantillas sin resultados. Reconstrucción desde Excel original completada: cinco tablas coinciden con V01 (rtol 1e-10 / atol 1e-8). Descarga UCI y Colab remoto no comprobados. Anotación humana y modelos pendientes.
+
+## 18/12/2026 – V03
+ChatGPT preparó la auditoría de patrones, la sustitución del corpus sintético y sus controles automáticos antes de modelar. Se separó el generador de anomalías mediante un estado fijo. Pendientes la anotación independiente, el consenso y las pruebas en Colab.
