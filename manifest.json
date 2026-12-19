@@ -8,8 +8,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4302,
-      "sha256": "88c42ee46c49f150f739ffb104ae41c560f285d949c18ea39e9ccb32dc0d5468"
+      "bytes": 4807,
+      "sha256": "0a4bec797c960578792bda3f7554ca8b4ea5d5df7521ab58687cc61c7ec12e1c"
     },
     {
       "path": "datos/agregados/kpi_semanal.csv",
@@ -53,13 +53,13 @@
     },
     {
       "path": "datos/sinteticos/pln_validacion_anotador_1.csv",
-      "bytes": 16356,
-      "sha256": "04753979c5722b7bf985c83ac00f3ac9a828f3839e37bf181c1fb375fcc3faef"
+      "bytes": 19388,
+      "sha256": "65bb2d69771b0f9e4921a22e5ce5575fbe8b78ff8f50b78a855a61913de19786"
     },
     {
       "path": "datos/sinteticos/pln_validacion_anotador_2.csv",
-      "bytes": 16356,
-      "sha256": "04753979c5722b7bf985c83ac00f3ac9a828f3839e37bf181c1fb375fcc3faef"
+      "bytes": 19384,
+      "sha256": "e2000060a62ce4c95d75a84c13a83d3b7001dd7603f158fa2f250aa056b2239f"
     },
     {
       "path": "datos/sinteticos/pln_validacion_consenso.csv",
@@ -88,13 +88,13 @@
     },
     {
       "path": "gobernanza/diccionario_datos.csv",
-      "bytes": 24656,
-      "sha256": "14516d5515ea9f42ce08b676f2574632775f08d47edf9e317213e0704057113b"
+      "bytes": 24526,
+      "sha256": "0a52b6017eac829ba59fb16fa4527f303efc5b2d7a66fce2624977f57888b29c"
     },
     {
       "path": "gobernanza/matriz_procedencia.csv",
-      "bytes": 2532,
-      "sha256": "97f7c5c58640a86068d4de357bc33acdc70563901c7c7889ad5aac14d1220a52"
+      "bytes": 2561,
+      "sha256": "c9d24b80efcc6ac3fa0acdf0b567b518d97a7f4d2254cfa336ebc67acad524ad"
     },
     {
       "path": "gobernanza/metodologia_E3_v02.md",
@@ -103,8 +103,8 @@
     },
     {
       "path": "gobernanza/protocolo_anotacion.md",
-      "bytes": 1549,
-      "sha256": "fefc10a37b81d1d04c387bdb01b93ebbf519e46d4809ba4e548f431290e9a7a6"
+      "bytes": 1558,
+      "sha256": "7ddb302157afaf43ee922837f3d56a23232b5090979e1ad3c8b73b53222a143b"
     },
     {
       "path": "gobernanza/validacion_datos_E1.json",
@@ -118,13 +118,13 @@
     },
     {
       "path": "gobernanza/verificacion_complementos.json",
-      "bytes": 667,
-      "sha256": "33904ff4961d8e79570573123fab3ab8864f3bbd7eb0a6eb75f8580dccc998c6"
+      "bytes": 954,
+      "sha256": "be0d9333ab6895d133818c5e5ae60a574bd3a3585a3942a3716df324ed6a9047"
     },
     {
       "path": "notebooks/00_Preparar_Datos_Colab.ipynb",
-      "bytes": 3569,
-      "sha256": "f4b4f89ad3977d5a0717d56e0b84db8abf3071c5be50c157b769b30c163fbd99"
+      "bytes": 3571,
+      "sha256": "1224862e2c9ccccdc1fb6ed6a0a0cbaace29305dd29282b3b3c6a2860b7956b2"
     },
     {
       "path": "parametros/config_prescripcion.json",
@@ -200,6 +200,11 @@
       "path": "scripts/preparar_datos.py",
       "bytes": 12117,
       "sha256": "67c670dcb3f95bd1451fc9b501a49d63050b1340aaac5e3468b70957a914150f"
+    },
+    {
+      "path": "scripts/comparar_anotaciones.py",
+      "bytes": 1878,
+      "sha256": "6b6cc1df74ceaad1b5e94c182ccbc36faa0cbe779f1896798ead9e1ff5084b29"
     }
   ]
 }

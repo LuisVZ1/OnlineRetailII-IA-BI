@@ -1,6 +1,6 @@
 {
   "PLN_texts": 3000,
-  "human_labels_status": "pending",
+  "human_labels_status": "two sets received; consensus pending",
   "anomaly_rows": 990,
   "synthetic_events": 80,
   "injected_weeks": 120,
@@ -15,7 +15,21 @@
   "pilot_profiles": 4,
   "pilot_units_per_profile_arm": 500,
   "E2_inputs_unchanged": false,
-  "templates_are_empty": true,
+  "templates_are_empty": false,
   "changed_data": "PLN only",
-  "PLN_patterns": 240
+  "PLN_patterns": 240,
+  "pre_consensus": {
+    "topic": {
+      "matches": 192,
+      "agreement": 0.96,
+      "kappa": 0.95426742
+    },
+    "sentiment": {
+      "matches": 192,
+      "agreement": 0.96,
+      "kappa": 0.9400075
+    },
+    "n": 200,
+    "pending_rows": 16
+  }
 }

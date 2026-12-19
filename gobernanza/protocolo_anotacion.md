@@ -1,4 +1,4 @@
-# Anotación humana de textos sintéticos (pendiente)
+# Anotación humana de textos sintéticos (consenso pendiente)
 
 1. Cada integrante recibe su CSV `pln_validacion_anotador_1.csv` o `pln_validacion_anotador_2.csv`. No abrir `pln_corpus.csv`, las etiquetas de generación ni las predicciones durante la anotación.
 2. Clasificar cada texto en un tema principal: quality, billing, delivery, returns, availability, price, service, general; sentimiento: negative, positive, neutral. Si contiene varios temas, elegir el motivo principal; registrar ambigüedad en notes. Considerar negación, ironía y contexto.

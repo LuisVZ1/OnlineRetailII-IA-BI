@@ -26,14 +26,14 @@ pln_entrenamiento.csv,generation_version,object,Generator version,0,public_candi
 pln_entrenamiento.csv,seed,int64,Random seed,0,public_candidate,review by model stage
 pln_validacion_anotador_2.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
 pln_validacion_anotador_2.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
-pln_validacion_anotador_2.csv,topic,float64,Independent human topic annotation; initially blank,200,public_candidate,review by model stage
-pln_validacion_anotador_2.csv,sentiment,float64,Independent human sentiment annotation; initially blank,200,public_candidate,review by model stage
-pln_validacion_anotador_2.csv,notes,float64,Human annotation rationale; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,topic,object,Submitted topic annotation,0,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,sentiment,object,Submitted sentiment annotation,0,public_candidate,review by model stage
+pln_validacion_anotador_2.csv,notes,float64,Notes excluded from public version,200,public_candidate,review by model stage
 pln_validacion_anotador_1.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
 pln_validacion_anotador_1.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
-pln_validacion_anotador_1.csv,topic,float64,Independent human topic annotation; initially blank,200,public_candidate,review by model stage
-pln_validacion_anotador_1.csv,sentiment,float64,Independent human sentiment annotation; initially blank,200,public_candidate,review by model stage
-pln_validacion_anotador_1.csv,notes,float64,Human annotation rationale; initially blank,200,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,topic,object,Submitted topic annotation,0,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,sentiment,object,Submitted sentiment annotation,0,public_candidate,review by model stage
+pln_validacion_anotador_1.csv,notes,float64,Notes excluded from public version,200,public_candidate,review by model stage
 anomalias_controladas.csv,week_start,object,Monday starting complete calendar week,0,public_candidate,review by model stage
 anomalias_controladas.csv,gross_identified_gbp,float64,Observed gross identified positive merchandise purchase GBP without retrospective adjustment,0,public_candidate,review by model stage
 anomalias_controladas.csv,scenario_id,object,Simulation replicate ID,0,public_candidate,review by model stage
