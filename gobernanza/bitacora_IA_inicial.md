@@ -10,3 +10,6 @@ ChatGPT contrastó guías, transcripción y ejemplos S2/S3; preparó hipótesis 
 
 ## 18/12/2026 – V03
 ChatGPT preparó la auditoría de patrones, la sustitución del corpus sintético y sus controles automáticos antes de modelar. Se separó el generador de anomalías mediante un estado fijo. Pendientes la anotación independiente, el consenso y las pruebas en Colab.
+
+## 19/12/2026 – Consenso E2A
+ChatGPT comparó los archivos, propuso criterios para los cuatro patrones de discrepancia y aplicó las decisiones confirmadas por ambos anotadores. Se conservaron las etiquetas iniciales y se validaron los identificadores y textos.

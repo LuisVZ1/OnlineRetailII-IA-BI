@@ -1,6 +1,6 @@
 {
   "PLN_texts": 3000,
-  "human_labels_status": "two sets received; consensus pending",
+  "human_labels_status": "consensus confirmed",
   "anomaly_rows": 990,
   "synthetic_events": 80,
   "injected_weeks": 120,
@@ -31,5 +31,12 @@
     },
     "n": 200,
     "pending_rows": 16
+  },
+  "consensus": {
+    "date": "2026-12-19",
+    "n": 200,
+    "initial_full_matches": 184,
+    "resolved": 16,
+    "pending": 0
   }
 }

@@ -9,11 +9,11 @@ pln_corpus.csv,synthetic_flag,bool,True for synthetic records,0,public_candidate
 pln_corpus.csv,template_family,object,Generation family identifier,0,public_candidate,review by model stage
 pln_corpus.csv,generation_version,object,Generator version,0,public_candidate,review by model stage
 pln_corpus.csv,seed,int64,Random seed,0,public_candidate,review by model stage
-pln_validacion_consenso.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
+pln_validacion_consenso.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,never predictor
 pln_validacion_consenso.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
-pln_validacion_consenso.csv,topic,float64,Independent human topic annotation; initially blank,200,public_candidate,review by model stage
-pln_validacion_consenso.csv,sentiment,float64,Independent human sentiment annotation; initially blank,200,public_candidate,review by model stage
-pln_validacion_consenso.csv,notes,float64,Human annotation rationale; initially blank,200,public_candidate,review by model stage
+pln_validacion_consenso.csv,topic,object,Consensus topic label,0,public_candidate,never predictor
+pln_validacion_consenso.csv,sentiment,object,Consensus sentiment label,0,public_candidate,never predictor
+pln_validacion_consenso.csv,notes,object,Reason for adjudication,184,public_candidate,never predictor
 pln_entrenamiento.csv,text_id,object,Fictional text identifier; no customer link,0,public_candidate,review by model stage
 pln_entrenamiento.csv,text,object,Synthetic English message,0,public_candidate,review by model stage
 pln_entrenamiento.csv,topic_generation,object,"Intended topic from generator, not human truth",0,public_candidate,review by model stage

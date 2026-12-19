@@ -5,7 +5,7 @@ clientes_rfm.csv,derived_real,E1 silver,cutoff 2011-11-30; 180d RFM,E2A,private;
 candidatos_prescripcion.csv,derived_real,snapshot,current month buyers November 2011; no target,E3,private; risk not yet predicted
 kpi_semanal.csv,derived_real,E1 silver,gross identified purchases before retrospective reversal adjustment; E1 comparator separately,E2A,aggregate; no implied business hours
 resumen_cohortes.csv,derived_real,snapshot,aggregate candidates and matured labels,E2B/E3,aggregate only
-pln_*,synthetic texts and submitted annotations,English template generator v3,3000 synthetic texts; two completed annotation sets; consensus pending,E2A,no real clients; synthetic-only evaluation; template bias
+pln_*,synthetic texts and submitted annotations,English template generator v3,3000 synthetic texts; two completed annotation sets; consensus confirmed for 200 cases,E2A,no real clients; synthetic-only evaluation; template bias
 anomalias_controladas.csv / registro_anomalias.csv,mixed_real_synthetic,weekly KPI,10 replicas; validation/test injection; train untouched,E2A,uninjected not proven normal; report benchmark against injections only
 supuestos_economicos.csv / config_prescripcion.json,assumed,illustrative academic design,scenario bounds not empirically estimated,E2A/E2B/E3,V02 contrastada con P_S3; supuestos pendientes de aprobación del equipo
 plan_monitoreo.csv / plantilla_registro_uso.csv,proposed_plan,book Ch3 / E3 requirements,monitoring plan and empty operational record,E3,not deployed
